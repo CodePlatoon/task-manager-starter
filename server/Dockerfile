@@ -1,5 +1,7 @@
 FROM python:3.15.2-slim-trixie
 
+ENV PYTHONUNBUFFERED=1
+
 WORKDIR /app
 
 COPY requirements.txt .

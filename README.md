@@ -24,7 +24,7 @@ Open http://localhost:8000/api/v1/test/ and you should see `{"connected": true}`
 | Command | What it does |
 |---|---|
 | `docker compose ps` | both services and their status (`db` should say **healthy**) |
-| `docker compose logs -f backend` | Django's output; Ctrl+C stops following |
+| `docker compose logs -f backend` | Django's output, including your `print()`s; Ctrl+C stops following |
 | `docker compose exec backend bash` | a shell inside the Django container |
 | `docker compose down` | stop and remove the containers (the `task_data` volume keeps your data) |
 
