@@ -36,7 +36,7 @@ class LogIn(APIView):
             Token.objects.get_or_create(user=user)
             return Response({"token":user.auth_token.key, "email":user.email})
         else:
-            return Response("No user matching credentials", status=s.HTTP_404_NOT_FOUND)
+            return Response("No user matching credentials", status=s.HTTP_401_UNAUTHORIZED)
         
 class UserView(APIView):
     authentication_classes = [TokenAuthentication]
